@@ -1,0 +1,34 @@
+Company: TechFlow Solutions
+Version: 1.0 | Date: 2025-01-15
+
+1) Company Overview
+TechFlow Solutions is a software development and IT consulting company specializing in enterprise solutions. We provide custom software development, cloud migration services, and technical consulting to businesses worldwide.
+
+2) Services Offered
+- Custom Software Development: Building tailored solutions for specific business needs
+- Cloud Migration: Moving legacy systems to modern cloud infrastructure
+- Technical Consulting: Expert advice on technology strategy and implementation
+- Quality Assurance: Comprehensive testing and quality control services
+- Project Management: End-to-end project coordination and delivery
+
+3) Working Hours
+Our standard business hours are Monday through Friday, 9:00 AM to 6:00 PM EST. We offer extended support hours for premium clients, including weekend emergency support.
+
+4) Payment Terms
+- Initial consultation: Free for first 2 hours
+- Project deposit: 30% upfront payment required
+- Milestone payments: 40% at midpoint, 30% upon completion
+- Payment methods: Bank transfer, credit card, or PayPal
+- Invoice terms: Net 30 days for established clients
+
+5) Free Trial Period
+New clients receive a 14-day free trial for our cloud services. No credit card required for trial signup. Trial includes full access to basic features and email support.
+
+6) Data Privacy
+We comply with GDPR and CCPA regulations. Client data is encrypted at rest and in transit. We never share client information with third parties without explicit consent. Data retention period is 3 years minimum for compliance purposes.
+
+7) Support Channels
+- Email: support@techflow.example
+- Phone: +1-555-0123 (9 AM - 6 PM EST)
+- Live Chat: Available on website during business hours
+- Emergency Hotline: +1-555-0911 (Premium clients only)
